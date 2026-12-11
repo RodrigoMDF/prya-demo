@@ -1,1 +1,222 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prya Espaço de Beleza e Bem-Estar | Icaraí — Niterói</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Cormorant Garamond', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            prya: {
+              plum: '#2B111C',
+              wine: '#4A1D2F',
+              rose: '#C87D87',
+              blush: '#FAF5F6',
+              cream: '#FFFDFD',
+              gold: '#C59B5F'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .hero-bg {
+      background: linear-gradient(180deg, rgba(43, 17, 28, 0.90) 0%, rgba(74, 29, 47, 0.82) 55%, rgba(43, 17, 28, 0.95) 100%),
+                  url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    }
+  </style>
+</head>
+<body class="bg-prya-cream text-zinc-800 font-sans antialiased">
+
+  <header class="sticky top-0 z-50 shadow-md">
+    <div class="bg-prya-wine text-prya-blush text-[11px] sm:text-xs font-medium py-1.5 px-3 text-center border-b border-white/10">
+      ✨ Prévia demonstrativa exclusiva criada pela <strong class="text-amber-200">RD Digital</strong> para o Prya Espaço de Beleza
+    </div>
+
+    <div class="bg-white/95 backdrop-blur-md border-b border-rose-100">
+      <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+        <a href="#" class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-full bg-prya-plum flex items-center justify-center text-prya-rose font-serif italic font-bold text-xl shadow-sm">
+            p
+          </div>
+          <div>
+            <span class="font-serif font-bold text-2xl tracking-wide text-prya-plum block leading-none">prya</span>
+            <span class="text-[9px] uppercase tracking-[0.2em] text-prya-rose font-semibold">Beleza & Bem-Estar • Icaraí</span>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-zinc-600">
+          <a href="#servicos" class="hover:text-prya-wine transition">Especialidades</a>
+          <a href="#espaco" class="hover:text-prya-wine transition">O Espaço</a>
+          <a href="#pacotes" class="hover:text-prya-wine transition">Experiências</a>
+          <a href="#agendamento" class="hover:text-prya-wine transition">Agendamento Rápido</a>
+        </nav>
+
+        <a href="https://wa.me/5521973867220?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Prya%20Espa%C3%A7o%20de%20Beleza!" target="_blank"
+           class="bg-prya-wine hover:bg-prya-plum text-white font-semibold text-xs px-4 py-2.5 rounded-full transition flex items-center gap-1.5 shadow-sm shrink-0">
+          <i class="fa-brands fa-whatsapp text-sm text-emerald-300"></i>
+          <span>Agendar</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-bg py-14 sm:py-24 text-white">
+    <div class="max-w-5xl mx-auto px-4 text-center space-y-6">
+      <div class="inline-flex items-center gap-2 bg-white/10 border border-rose-200/30 rounded-full px-4 py-1.5 text-xs font-medium text-rose-100">
+        <i class="fa-solid fa-sparkles text-amber-300"></i>
+        <span>ICARAÍ • NITERÓI — CUIDADO PERSONALIZADO</span>
+      </div>
+
+      <h1 class="font-serif font-bold text-4xl sm:text-6xl leading-[1.08] max-w-3xl mx-auto">
+        Realce sua beleza natural em um ambiente pensado para o seu <span class="italic text-rose-200">bem-estar</span>.
+      </h1>
+
+      <p class="text-rose-100/90 text-sm sm:text-lg max-w-2xl mx-auto leading-relaxed font-normal">
+        Colorimetria, mechas, tratamentos capilares, estética facial e cuidados completos com atendimento acolhedor no coração de Icaraí.
+      </p>
+
+      <div class="flex flex-col sm:flex-row justify-center gap-3 pt-2">
+        <a href="#agendamento"
+           class="bg-prya-rose hover:bg-rose-400 text-prya-plum font-bold text-xs sm:text-sm px-7 py-4 rounded-full transition flex items-center justify-center gap-2 shadow-lg">
+          <i class="fa-brands fa-whatsapp text-base"></i>
+          SOLICITAR HORÁRIO PELO WHATSAPP
+        </a>
+        <a href="#servicos"
+           class="bg-white/10 hover:bg-white/20 border border-white/25 text-white font-medium text-xs sm:text-sm px-7 py-4 rounded-full transition">
+          Conhecer Serviços
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos" class="py-16 bg-prya-blush">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center max-w-xl mx-auto mb-12 space-y-2">
+        <span class="text-prya-rose font-semibold text-xs uppercase tracking-[0.25em]">Menu de Serviços</span>
+        <h2 class="font-serif font-bold text-3xl sm:text-5xl text-prya-plum">Nossas Especialidades</h2>
+        <p class="text-zinc-500 text-xs sm:text-sm">Escolha o procedimento desejado e envie sua solicitação direto para nossa recepção.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm flex flex-col justify-between">
+          <div>
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="Cabelos e Mechas" class="w-full h-52 object-cover">
+            <div class="p-6 space-y-2">
+              <h3 class="font-serif font-bold text-2xl text-prya-plum">Mechas, Corte & Colorimetria</h3>
+              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">Iluminados sofisticados, cortes modernos e diagnóstico personalizado respeitando a saúde dos fios.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <a href="https://wa.me/5521973867220?text=Ol%C3%A1!%20Gostaria%20de%20informações%20sobre%20Mechas%20e%20Colorimetria%20no%20Prya." target="_blank"
+               class="text-prya-wine font-bold text-xs uppercase tracking-wider flex items-center gap-2 hover:gap-3 transition-all">
+              Consultar horário <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm flex flex-col justify-between">
+          <div>
+            <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80" alt="Tratamentos Capilares" class="w-full h-52 object-cover">
+            <div class="p-6 space-y-2">
+              <h3 class="font-serif font-bold text-2xl text-prya-plum">Terapia & Reconstrução Capilar</h3>
+              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">Protocolos de nutrição profunda, alinhamento e brilho intenso com linhas profissionais selecionadas.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <a href="https://wa.me/5521973867220?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20Tratamento%20Capilar%20no%20Prya." target="_blank"
+               class="text-prya-wine font-bold text-xs uppercase tracking-wider flex items-center gap-2 hover:gap-3 transition-all">
+              Consultar horário <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm flex flex-col justify-between">
+          <div>
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80" alt="Unhas e Estética" class="w-full h-52 object-cover">
+            <div class="p-6 space-y-2">
+              <h3 class="font-serif font-bold text-2xl text-prya-plum">Manicure, Design & Estética</h3>
+              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">Cuidados com unhas, design de sobrancelhas, limpeza de pele e massagens relaxantes.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <a href="https://wa.me/5521973867220?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20Manicure%20ou%20Est%C3%A9tica%20no%20Prya." target="_blank"
+               class="text-prya-wine font-bold text-xs uppercase tracking-wider flex items-center gap-2 hover:gap-3 transition-all">
+              Consultar horário <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="agendamento" class="py-16 bg-white border-t border-rose-100">
+    <div class="max-w-4xl mx-auto px-4">
+      <div class="bg-prya-plum text-white rounded-3xl p-6 sm:p-10 grid md:grid-cols-2 gap-8 items-center shadow-xl">
+        <div class="space-y-3">
+          <span class="text-prya-rose font-semibold text-xs uppercase tracking-[0.2em]">Atendimento Ágil</span>
+          <h2 class="font-serif font-bold text-3xl sm:text-4xl leading-tight">Pré-agende seu horário em 15 segundos</h2>
+          <p class="text-rose-100/80 text-xs sm:text-sm leading-relaxed">
+            Selecione o serviço e o turno preferido — a mensagem já chega organizada no WhatsApp da recepção do Prya.
+          </p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-5 space-y-3">
+          <div>
+            <label class="text-[11px] uppercase tracking-wider text-rose-200 block mb-1">Procedimento desejado</label>
+            <select id="servico-sel" class="w-full bg-prya-plum border border-rose-200/30 rounded-xl px-3.5 py-3 text-sm text-white">
+              <option value="Corte / Escova">Corte / Escova</option>
+              <option value="Mechas / Colorimetria">Mechas / Colorimetria</option>
+              <option value="Tratamento / Hidratação Capilar">Tratamento / Hidratação Capilar</option>
+              <option value="Manicure / Pedicure">Manicure / Pedicure</option>
+              <option value="Estética Facial / Sobrancelhas">Estética Facial / Sobrancelhas</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="text-[11px] uppercase tracking-wider text-rose-200 block mb-1">Melhor período</label>
+            <select id="turno-sel" class="w-full bg-prya-plum border border-rose-200/30 rounded-xl px-3.5 py-3 text-sm text-white">
+              <option value="Manhã">Manhã</option>
+              <option value="Tarde">Tarde</option>
+              <option value="Sábado">Sábado</option>
+            </select>
+          </div>
+
+          <button onclick="enviarAgendamento()"
+                  class="w-full bg-prya-rose hover:bg-rose-400 text-prya-plum font-bold py-3.5 rounded-xl text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-md">
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            ENVIAR PEDIDO NO WHATSAPP
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-prya-plum text-rose-100/70 py-8 px-4 text-center text-xs space-y-2 border-t border-white/10">
+    <p>© 2026 Prya Espaço de Beleza e Bem-Estar — Icaraí, Niterói/RJ.</p>
+    <p>Prévia demonstrativa desenvolvida por <strong class="text-rose-200">RD Digital</strong> • Sites & Experiência Mobile</p>
+  </footer>
+
+  <script>
+    function enviarAgendamento() {
+      const servico = document.getElementById('servico-sel').value;
+      const turno = document.getElementById('turno-sel').value;
+      const msg = encodeURIComponent(`Olá! Vim pelo novo site do Prya e gostaria de consultar horários para *${servico}* no período da *${turno}*.`);
+      window.open(`https://wa.me/5521973867220?text=${msg}`, '_blank');
+    }
+  </script>
+</body>
+</html>
